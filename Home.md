@@ -1,6 +1,6 @@
 
-week1 team up; create repository
+**week1 **team up; create repository
 
-week2 solvespace four bar practice
+**week2** solvespace four bar practice
 
-week3
+**week3**
