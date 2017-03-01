@@ -1,3 +1,4 @@
 Welcome to the 2017springcd_hw wiki!
-## week1 分組 創立倉儲
-## week2 
+# week1 team up; create repository
+# week2 four bar practice
+# week3
